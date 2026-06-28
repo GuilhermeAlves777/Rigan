@@ -1,0 +1,6 @@
+@RiganAPI_HostAddress = http://localhost:5069
+
+GET {{RiganAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

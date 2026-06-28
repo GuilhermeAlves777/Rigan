@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "RiganAPI.Repository": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:62803;http://localhost:62804"
+    }
+  }
+}
